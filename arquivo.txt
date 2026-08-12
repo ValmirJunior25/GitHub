@@ -1,4 +1,5 @@
-frase qualquer
+branch master
+
 mais uma frase qualquer
 mais
 frase qualquer
